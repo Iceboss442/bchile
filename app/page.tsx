@@ -28,7 +28,7 @@ export default function Home() {
           className="opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/70 to-charcoal/30" />
-        <div className="container-custom relative z-10 pt-28 xl:pt-32">
+        <div className="container-custom relative z-10 pt-20 sm:pt-24 xl:pt-32">
           <Reveal>
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold/40 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
               Enugu&apos;s Premier Custom Tailoring Studio

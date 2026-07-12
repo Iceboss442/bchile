@@ -20,7 +20,7 @@ export default function PageHero({
   image?: string;
 }) {
   return (
-    <section className="relative flex min-h-[52vh] items-end overflow-hidden bg-charcoal pt-28 xl:pt-32">
+    <section className="relative flex min-h-[52vh] items-end overflow-hidden bg-charcoal pt-20 sm:pt-24 xl:pt-32">
       <Photo
         fill
         priority
