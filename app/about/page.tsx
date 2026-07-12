@@ -12,7 +12,7 @@ import { photos } from "@/lib/photos";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Meet B'chile Fashion World — Enugu's custom tailoring studio in Emene, blending traditional Nigerian craftsmanship with modern fashion design since 2014.",
+    "Meet B'chile Fashion World, Enugu's custom tailoring studio in Emene, blending traditional Nigerian craftsmanship with modern fashion design since 2014.",
   alternates: { canonical: "/about" },
 };
 
@@ -47,15 +47,15 @@ export default function AboutPage() {
                 full-service design studio trusted by clients across Enugu State and beyond.
               </p>
               <p>
-                Our founder learned the trade the traditional way — hand-stitching, pattern-drafting, and
-                fitting — before layering on modern design training to bridge two worlds: the rich
+                Our founder learned the trade the traditional way: hand-stitching, pattern-drafting, and
+                fitting, before layering on modern design training to bridge two worlds: the rich
                 tailoring heritage of South-East Nigeria, and the clean, structured silhouettes of
                 contemporary fashion houses. That combination is still the heart of everything we make
                 today.
               </p>
               <p>
                 Over ten years later, B&apos;chile has dressed brides, grooms, executives, and everyday
-                clients for the moments that matter most — always with the same promise: precision,
+                clients for the moments that matter most, always with the same promise: precision,
                 creativity, and a fit that feels like it was made for no one else but you. Because it was.
               </p>
             </div>
@@ -108,13 +108,13 @@ export default function AboutPage() {
             </h2>
             <p className="mt-6 text-base leading-relaxed text-warmgray-light sm:text-lg">
               That philosophy guides every consultation at B&apos;chile. Our design team doesn&apos;t just
-              take measurements — we listen. We ask what the occasion means to you, how you want to feel
+              take measurements; we listen. We ask what the occasion means to you, how you want to feel
               walking into the room, and what story your clothing should tell. Only then does the cutting
               begin.
             </p>
             <p className="mt-4 text-base leading-relaxed text-warmgray-light sm:text-lg">
               Today, that same care extends across our entire team of pattern-makers, seamstresses, and
-              stylists — each trained to the same exacting standard, so that every client, from a first
+              stylists, each trained to the same exacting standard, so that every client, from a first
               alteration to a full bridal commission, receives work of the same uncompromising quality.
             </p>
           </Reveal>
@@ -205,7 +205,7 @@ export default function AboutPage() {
                 },
                 {
                   t: "Perfect Fit Guarantee",
-                  d: "Every custom order includes fittings until the garment sits exactly right — no exceptions.",
+                  d: "Every custom order includes fittings until the garment sits exactly right, no exceptions.",
                 },
                 {
                   t: "Attention to Detail",
@@ -238,7 +238,7 @@ export default function AboutPage() {
               Proudly Serving Enugu &amp; Beyond
             </h2>
             <p className="mt-5 text-base leading-relaxed text-warmgray sm:text-lg">
-              Our studio sits at #25 Chief Oliver Agbo Lane, Emene — a neighbourhood we&apos;re proud to
+              Our studio sits at #25 Chief Oliver Agbo Lane, Emene, a neighbourhood we&apos;re proud to
               call home. While our roots are firmly in Enugu East, our client base spans Enugu State and
               clients travelling in from across Nigeria for occasion wear, corporate wardrobes, and
               bridal commissions.

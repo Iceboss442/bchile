@@ -51,7 +51,7 @@ export default function PlaceholderImage({
     <div
       className={clsx("relative overflow-hidden", fill ? "absolute inset-0" : "h-full w-full", className)}
       role="img"
-      aria-label={`${label}${desc ? ` — ${desc}` : ""}`}
+      aria-label={`${label}${desc ? `, ${desc}` : ""}`}
     >
       {/* base gradient layer */}
       <div className="absolute inset-0" style={{ backgroundImage: t.gradient }} />

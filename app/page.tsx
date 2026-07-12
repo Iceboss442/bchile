@@ -22,7 +22,7 @@ export default function Home() {
           priority
           tone="charcoal"
           label="Elegant Nigerian model in a tailored gold-trimmed agbada, studio portrait"
-          desc="Hero photograph — full-bleed, 1920×1200"
+          desc="Hero photograph, full-bleed, 1920×1200"
           src={photos.heroAgbada}
           alt="Elegant Nigerian man in a tailored traditional agbada"
           className="opacity-80"
@@ -42,7 +42,7 @@ export default function Home() {
           <Reveal delay={0.2}>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-warmgray-light sm:text-lg">
               B&apos;chile Fashion World crafts bespoke garments, expert alterations, and personalised style
-              direction from our studio in Emene, Enugu East — for clients who refuse to settle for
+              direction from our studio in Emene, Enugu East, for clients who refuse to settle for
               anything less than a perfect fit.
             </p>
           </Reveal>
@@ -102,7 +102,7 @@ export default function Home() {
               Where Enugu Meets <span className="italic text-gold-dark">Timeless Fashion</span>
             </h2>
             <p className="mt-6 text-base leading-relaxed text-warmgray sm:text-lg">
-              For over a decade, B&apos;chile Fashion World has been turning fabric into feeling — blending
+              For over a decade, B&apos;chile Fashion World has been turning fabric into feeling, blending
               traditional Nigerian craftsmanship with modern silhouettes to dress clients who want to look
               as good as they feel. Every garment that leaves our Emene studio is built around one
               promise: a perfect fit, every time.
@@ -166,7 +166,7 @@ export default function Home() {
             <SectionHeading
               eyebrow="Our Craft"
               title="A Glimpse Into Our Portfolio"
-              desc="Traditional, corporate, bridal, and casual pieces — every look tailored to the client who wears it."
+              desc="Traditional, corporate, bridal, and casual pieces, every look tailored to the client who wears it."
             />
           </Reveal>
           <div className="mt-16 grid grid-cols-2 gap-4 sm:grid-cols-4">

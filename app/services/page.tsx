@@ -11,7 +11,7 @@ import { waLink } from "@/lib/site";
 import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
-  title: "Services — Custom Design, Alterations & Consultations",
+  title: "Services: Custom Design, Alterations & Consultations",
   description:
     "Explore B'chile Fashion World's services in Enugu: custom fashion design from ₦15,000, professional alterations from ₦3,000, and style consultations at ₦5,000/hour.",
   alternates: { canonical: "/services" },
@@ -40,7 +40,7 @@ export default function ServicesPage() {
               <div className="aspect-[4/3]">
                 <Photo
                   tone={tones[i % tones.length]}
-                  label={`${s.title} — signature project photograph`}
+                  label={`${s.title}: signature project photograph`}
                   desc="1200×900"
                   src={serviceImages[i]}
                   alt={`${s.title} in progress at B'chile Fashion World`}

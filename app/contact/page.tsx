@@ -100,8 +100,8 @@ export default function ContactPage() {
                 For bookings, use our{" "}
                 <a href="/book-consultation" className="text-gold-dark underline underline-offset-2">
                   consultation form
-                </a>{" "}
-                — for everything else, reach us here.
+                </a>
+                . For everything else, reach us here.
               </p>
               <div className="mt-8">
                 <ContactForm />

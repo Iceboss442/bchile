@@ -19,7 +19,7 @@ export default function BookConsultationPage() {
       <PageHero
         eyebrow="Let's Begin"
         title="Book Your Consultation"
-        desc="Tell us about your project and preferred time — our team will confirm your appointment shortly after."
+        desc="Tell us about your project and preferred time, and our team will confirm your appointment shortly after."
         crumb="Book a Consultation"
         imgLabel="Client and stylist reviewing fabric swatches together"
         imgDesc="Booking hero photograph, 1920×1000"

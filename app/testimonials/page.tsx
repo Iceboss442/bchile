@@ -23,7 +23,7 @@ export default function TestimonialsPage() {
       <PageHero
         eyebrow="Client Love"
         title="Stories From Our Clients"
-        desc="Real words from real clients — on fit, craftsmanship, and the confidence a well-made garment brings."
+        desc="Real words from real clients: on fit, craftsmanship, and the confidence a well-made garment brings."
         crumb="Testimonials"
         imgLabel="Happy client in finished custom garment, candid smile"
         imgDesc="Testimonials hero photograph, 1920×1000"

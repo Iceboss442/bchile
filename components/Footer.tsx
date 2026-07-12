@@ -17,7 +17,7 @@ export default function Footer() {
             </span>
           </Link>
           <p className="max-w-xs text-sm leading-relaxed text-warmgray-light">
-            Custom tailoring, fashion design, alterations, and style consultations in Emene, Enugu East —
+            Custom tailoring, fashion design, alterations, and style consultations in Emene, Enugu East:
             precision, creativity, and style in every stitch.
           </p>
           <div className="mt-6 flex gap-3">

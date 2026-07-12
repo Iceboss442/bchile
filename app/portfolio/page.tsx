@@ -9,7 +9,7 @@ import { photos } from "@/lib/photos";
 export const metadata: Metadata = {
   title: "Portfolio & Gallery",
   description:
-    "Browse B'chile Fashion World's portfolio of custom tailoring in Enugu — traditional, bridal, corporate, casual wear and alteration transformations.",
+    "Browse B'chile Fashion World's portfolio of custom tailoring in Enugu: traditional, bridal, corporate, casual wear and alteration transformations.",
   alternates: { canonical: "/portfolio" },
 };
 
@@ -19,7 +19,7 @@ export default function PortfolioPage() {
       <PageHero
         eyebrow="Our Craft"
         title="Portfolio & Gallery"
-        desc="A curated look at recent commissions — every piece designed and fitted for the client who wears it."
+        desc="A curated look at recent commissions, every piece designed and fitted for the client who wears it."
         crumb="Portfolio"
         imgLabel="Grid of styled garments on mannequins, studio lighting"
         imgDesc="Portfolio hero photograph, 1920×1000"

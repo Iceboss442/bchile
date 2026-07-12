@@ -76,7 +76,7 @@ export default function PricingPage() {
           <Reveal className="mx-auto mt-10 max-w-2xl text-center text-sm text-warmgray">
             <p>
               Prices shown are starting rates. Your exact quote depends on fabric choice, garment
-              complexity, embellishment, and turnaround time — confirmed during your consultation before
+              complexity, embellishment, and turnaround time, confirmed during your consultation before
               any work begins.
             </p>
           </Reveal>

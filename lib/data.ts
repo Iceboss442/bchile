@@ -24,9 +24,9 @@ export const services = [
     from: "₦15,000",
     icon: "Scissors",
     summary:
-      "From first sketch to finished garment — bespoke pieces built entirely around your body, your taste, and your occasion.",
+      "From first sketch to finished garment: bespoke pieces built entirely around your body, your taste, and your occasion.",
     description:
-      "Our signature service. You bring the inspiration — a fabric, a photo, a feeling — and our design team takes it from concept sketch through pattern-drafting, cutting, and hand-finishing to a garment made only for you. Every custom piece includes a full consultation, fabric sourcing guidance, and a minimum of two fittings to guarantee a flawless result.",
+      "Our signature service. You bring the inspiration, whether that's a fabric, a photo, or a feeling, and our design team takes it from concept sketch through pattern-drafting, cutting, and hand-finishing to a garment made only for you. Every custom piece includes a full consultation, fabric sourcing guidance, and a minimum of two fittings to guarantee a flawless result.",
     features: [
       "One-on-one design consultation",
       "Fabric sourcing & recommendation",
@@ -42,9 +42,9 @@ export const services = [
     from: "₦3,000",
     icon: "Ruler",
     summary:
-      "Give a beloved garment new life — precise resizing, repairs, and restyling with an invisible, couture-level finish.",
+      "Give a beloved garment new life: precise resizing, repairs, and restyling with an invisible, couture-level finish.",
     description:
-      "Whether it's a suit that needs to sit sharper through the shoulders, a gown that has to skim the waist just right, or a family heirloom that needs restoring, our alterations team treats every piece with the same care as a brand-new commission. We specialise in structural alterations — not just hemming — including resizing, re-cutting, and rebuilding.",
+      "Whether it's a suit that needs to sit sharper through the shoulders, a gown that has to skim the waist just right, or a family heirloom that needs restoring, our alterations team treats every piece with the same care as a brand-new commission. We specialise in structural alterations, not just hemming, including resizing, re-cutting, and rebuilding.",
     features: [
       "Resizing (take in / let out)",
       "Hemming, tapering & sleeve adjustment",
@@ -60,7 +60,7 @@ export const services = [
     from: "₦5,000/hr",
     icon: "Sparkles",
     summary:
-      "Sit down with our stylists to plan a wardrobe, an event look, or a full style direction — tailored strictly to you.",
+      "Sit down with our stylists to plan a wardrobe, an event look, or a full style direction, tailored strictly to you.",
     description:
       "Not sure where to start? Our consultation sessions are a relaxed, one-on-one working session with a senior stylist covering silhouette, colour, fabric, and occasion planning. Perfect before a big event, a new season, or simply a wardrobe reset. Every session ends with a clear style brief you can bring straight into a custom order.",
     features: [
@@ -78,7 +78,7 @@ export const processSteps = [
   {
     step: "01",
     title: "Consult",
-    desc: "We start with a conversation — your vision, your body, your budget, your occasion. In person or via WhatsApp.",
+    desc: "We start with a conversation: your vision, your body, your budget, your occasion. In person or via WhatsApp.",
   },
   {
     step: "02",
@@ -93,7 +93,7 @@ export const processSteps = [
   {
     step: "04",
     title: "Delivery",
-    desc: "Your finished garment is pressed, packaged, and ready — with styling notes on how to wear and care for it.",
+    desc: "Your finished garment is pressed, packaged, and ready, with styling notes on how to wear and care for it.",
   },
 ];
 
@@ -112,7 +112,7 @@ export const values = [
   },
   {
     title: "Client Satisfaction",
-    desc: "We are not finished until you love the way you look and feel in what we've made — that's our only real deadline.",
+    desc: "We are not finished until you love the way you look and feel in what we've made; that's our only real deadline.",
   },
 ];
 
@@ -295,7 +295,7 @@ export const testimonials = [
     name: "Obinna Okafor",
     location: "Trans-Ekulu, Enugu",
     rating: 5,
-    text: "I needed three suits altered before a work trip and they turned it around in four days with a perfect finish. You genuinely cannot tell they were altered — that's the mark of real skill.",
+    text: "I needed three suits altered before a work trip and they turned it around in four days with a perfect finish. You genuinely cannot tell they were altered; that's the mark of real skill.",
     tag: "Corporate Alterations",
     photo: photos.testimonialMan1,
   },
@@ -361,7 +361,7 @@ export const blogPosts = [
     slug: "how-to-choose-fabric-for-traditional-wear",
     title: "How to Choose the Right Fabric for Your Traditional Wear",
     excerpt:
-      "From Aso-Oke to George to Ankara — a practical guide to picking fabric that suits your occasion, budget, and the Enugu climate.",
+      "From Aso-Oke to George to Ankara: a practical guide to picking fabric that suits your occasion, budget, and the Enugu climate.",
     date: "2026-06-02",
     category: "Style Guide",
     tone: "gold" as const,

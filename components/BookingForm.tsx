@@ -61,7 +61,7 @@ export default function BookingForm() {
     }
 
     const waText = [
-      `New Consultation Request — ${siteConfig.name}`,
+      `New Consultation Request: ${siteConfig.name}`,
       `Name: ${name}`,
       `Phone: ${phone}`,
       email ? `Email: ${email}` : null,
@@ -86,7 +86,7 @@ export default function BookingForm() {
         <p className="max-w-sm text-warmgray">
           {FORMSPREE_ID
             ? "Your consultation request has been received. Our team will reach out within 24 hours to confirm your appointment."
-            : "We've opened WhatsApp with your request pre-filled — just hit send and our team will confirm your appointment shortly."}
+            : "We've opened WhatsApp with your request pre-filled. Just hit send and our team will confirm your appointment shortly."}
         </p>
         <Button variant="ghost" onClick={() => setSubmitted(false)}>
           Submit Another Request
@@ -125,7 +125,7 @@ export default function BookingForm() {
               {s.title}
             </option>
           ))}
-          <option value="Not Sure Yet">Not sure yet — need advice</option>
+          <option value="Not Sure Yet">Not sure yet, need advice</option>
         </select>
       </div>
 
@@ -164,7 +164,7 @@ export default function BookingForm() {
         />
         {!FORMSPREE_ID && fileNames.length > 0 && (
           <p className="mt-2 text-xs text-warmgray">
-            We&apos;ll note your file names in the WhatsApp message — please attach the actual images once
+            We&apos;ll note your file names in the WhatsApp message. Please attach the actual images once
             the chat opens.
           </p>
         )}

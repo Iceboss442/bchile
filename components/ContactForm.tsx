@@ -47,7 +47,7 @@ export default function ContactForm() {
     const phone = String(data.get("phone") || "");
     const email = String(data.get("email") || "");
     const waText = [
-      `Website Contact — ${siteConfig.name}`,
+      `Website Contact: ${siteConfig.name}`,
       `Name: ${name}`,
       phone ? `Phone: ${phone}` : null,
       email ? `Email: ${email}` : null,
@@ -66,7 +66,7 @@ export default function ContactForm() {
         <CheckCircle2 className="h-10 w-10 text-gold-dark" />
         <h3 className="font-serif-display text-xl text-charcoal">Message Sent</h3>
         <p className="max-w-sm text-sm text-warmgray">
-          Thank you for reaching out — we&apos;ll get back to you shortly.
+          Thank you for reaching out. We&apos;ll get back to you shortly.
         </p>
       </div>
     );
