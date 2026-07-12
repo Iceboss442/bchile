@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <>
       {/* HERO */}
-      <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-charcoal">
+      <section className="relative flex min-h-[100svh] items-start overflow-hidden bg-charcoal sm:min-h-[92vh] sm:items-center">
         <Photo
           fill
           priority
