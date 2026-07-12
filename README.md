@@ -79,42 +79,37 @@ the project.
 
 ---
 
-## 4. Replacing Placeholder Images
+## 4. Photography
 
-**No external images are used** — every photo slot on the site is rendered by
-`components/PlaceholderImage.tsx`, a styled gradient panel with a caption
-describing exactly what photograph belongs there (e.g. *"Elegant Nigerian
-model in a tailored gold-trimmed agbada, studio portrait"*). This keeps the
-site fast, always-working, and clearly marks every photography gap.
+Every photo slot on the site is populated with a real, free-to-use photograph
+sourced from [Pexels](https://www.pexels.com) (Pexels License — free for
+commercial use, no attribution required). The full curated list, with a link
+back to each photo's source page, lives in **`lib/photos.ts`**.
 
-**To swap in a real photo:**
+Rendering goes through **`components/Photo.tsx`**: pass it a `src` and it
+renders a real `next/image`; omit `src` and it falls back to
+`components/PlaceholderImage.tsx`, a styled gradient panel captioned with what
+photo belongs there. This means any slot can be swapped to a placeholder (or
+back) without touching page markup.
 
-1. Add your image to `public/images/...` (create the folder).
-2. Find the relevant `<PlaceholderImage ... />` usage (search the page/component
-   — the `label` prop text matches what you see on the live site) and replace
-   it with Next.js's `<Image>`:
+**To swap any photo for your own brand photography:**
 
-   ```tsx
-   import Image from "next/image";
+1. Add your image to `public/images/...`, or use another hosted image URL.
+2. Open `lib/photos.ts` and change that entry's value — every page that uses
+   it updates automatically. For a local file: `heroAgbada: "/images/hero.jpg"`.
+3. If you host images on a domain other than Pexels, add that hostname to
+   `images.remotePatterns` in `next.config.ts`.
 
-   <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm">
-     <Image
-       src="/images/hero-agbada.jpg"
-       alt="Elegant Nigerian model in a tailored gold-trimmed agbada"
-       fill
-       className="object-cover"
-       priority
-     />
-   </div>
-   ```
+**Recommended replacements over time**, in priority order: the hero portrait,
+the founder/workshop portraits on the About page, and the 8 portfolio items
+in `lib/data.ts` → `portfolioItems` — real photos of your own finished
+garments will convert far better here than any stock photo.
 
-3. Recommended shot list (also visible as captions on the live placeholders):
-   hero full-bleed portrait, founder/workshop portraits, one photo per
-   portfolio item (`lib/data.ts` → `portfolioItems`), one per service, and
-   testimonial headshots. Aim for consistent, warm, editorial lighting.
-
-You do **not** need to replace every image before launch — the placeholders
-are designed to look intentional, not broken.
+> **Note:** the photos were sourced via live web search and their URLs were
+> verified to resolve at curation time, but this repo's build/dev environment
+> had no outbound internet access, so the final on-page rendering couldn't be
+> visually confirmed here. Do a quick visual pass after your first deploy (or
+> in your own local `npm run dev`) to confirm everything loads as expected.
 
 ---
 

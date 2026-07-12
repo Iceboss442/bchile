@@ -3,8 +3,9 @@ import { ArrowRight, Calendar } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import Button from "@/components/Button";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Photo from "@/components/Photo";
 import { blogPosts } from "@/lib/data";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Journal — Style Guides & Fashion Tips",
@@ -23,6 +24,7 @@ export default function BlogPage() {
         crumb="Journal"
         imgLabel="Flat lay of sketchbook, fabric swatches, and measuring tape"
         imgDesc="Blog hero photograph, 1920×1000"
+        image={photos.blogFabricFlatlay}
       />
 
       <section className="py-20 sm:py-28">
@@ -31,7 +33,14 @@ export default function BlogPage() {
             <Reveal key={post.slug} delay={i * 0.1}>
               <article className="card-elevated flex h-full flex-col overflow-hidden rounded-sm">
                 <div className="aspect-[16/10]">
-                  <PlaceholderImage tone={post.tone} label={post.title} desc="Journal cover image, 800×500" />
+                  <Photo
+                    tone={post.tone}
+                    label={post.title}
+                    desc="Journal cover image, 800×500"
+                    src={post.photo}
+                    alt={post.title}
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center gap-2 text-xs uppercase tracking-[0.1em] text-gold-dark">

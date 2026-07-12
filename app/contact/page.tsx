@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
 import { siteConfig, telLink, mailLink, waLink, defaultWaMessage } from "@/lib/site";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -22,6 +23,7 @@ export default function ContactPage() {
         crumb="Contact"
         imgLabel="Exterior of the B'chile studio storefront"
         imgDesc="Contact hero photograph, 1920×1000"
+        image={photos.storefrontExterior}
       />
 
       <section className="py-20 sm:py-28">

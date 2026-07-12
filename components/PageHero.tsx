@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import PlaceholderImage from "./PlaceholderImage";
+import Photo from "./Photo";
 
 export default function PageHero({
   eyebrow,
@@ -9,6 +9,7 @@ export default function PageHero({
   crumb,
   imgLabel,
   imgDesc,
+  image,
 }: {
   eyebrow: string;
   title: string;
@@ -16,10 +17,20 @@ export default function PageHero({
   crumb: string;
   imgLabel: string;
   imgDesc?: string;
+  image?: string;
 }) {
   return (
     <section className="relative flex min-h-[52vh] items-end overflow-hidden bg-charcoal pt-24">
-      <PlaceholderImage fill tone="charcoal" label={imgLabel} desc={imgDesc} className="opacity-50" />
+      <Photo
+        fill
+        priority
+        tone="charcoal"
+        label={imgLabel}
+        desc={imgDesc}
+        src={image}
+        alt={imgLabel}
+        className="opacity-60"
+      />
       <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/80 to-charcoal/40" />
       <div className="container-custom relative z-10 pb-14">
         <div className="mb-4 flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-warmgray-light">

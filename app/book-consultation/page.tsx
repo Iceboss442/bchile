@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import BookingForm from "@/components/BookingForm";
 import { siteConfig, telLink } from "@/lib/site";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Book a Consultation",
@@ -22,6 +23,7 @@ export default function BookConsultationPage() {
         crumb="Book a Consultation"
         imgLabel="Client and stylist reviewing fabric swatches together"
         imgDesc="Booking hero photograph, 1920×1000"
+        image={photos.serviceConsultation}
       />
 
       <section className="py-20 sm:py-28">

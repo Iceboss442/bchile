@@ -4,7 +4,7 @@ import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import clsx from "clsx";
-import PlaceholderImage from "./PlaceholderImage";
+import Photo from "./Photo";
 import { portfolioCategories, portfolioItems, type PortfolioCategory } from "@/lib/data";
 
 export default function PortfolioGrid() {
@@ -61,7 +61,14 @@ export default function PortfolioGrid() {
               className="group relative block aspect-[4/5] overflow-hidden rounded-sm text-left"
             >
               <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
-                <PlaceholderImage tone={item.tone} label={item.title} desc={item.fabric} showIcon={false} />
+                <Photo
+                  tone={item.tone}
+                  label={item.title}
+                  desc={item.fabric}
+                  src={item.photo}
+                  alt={item.title}
+                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                />
               </div>
               <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-charcoal/90 via-charcoal/10 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                 <p className="text-[10px] uppercase tracking-[0.14em] text-gold">{item.category}</p>
@@ -119,7 +126,15 @@ export default function PortfolioGrid() {
               className="w-full max-w-3xl"
             >
               <div className="aspect-[4/3] w-full">
-                <PlaceholderImage tone={current.tone} label={current.title} desc={current.fabric} className="rounded-sm" />
+                <Photo
+                  tone={current.tone}
+                  label={current.title}
+                  desc={current.fabric}
+                  src={current.photo}
+                  alt={current.title}
+                  className="rounded-sm"
+                  sizes="90vw"
+                />
               </div>
               <div className="mt-6 text-center text-ivory">
                 <p className="text-xs uppercase tracking-[0.16em] text-gold">{current.category}</p>

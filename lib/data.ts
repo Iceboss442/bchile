@@ -1,3 +1,5 @@
+import { photos } from "./photos";
+
 export type ImgSpec = {
   label: string;
   desc: string;
@@ -133,6 +135,7 @@ export const portfolioItems: {
   client: string;
   desc: string;
   tone: ImgSpec["tone"];
+  photo: string;
 }[] = [
   {
     id: 1,
@@ -142,6 +145,7 @@ export const portfolioItems: {
     client: "Groom's traditional wedding look",
     desc: "A three-piece agbada with gold thread embroidery, tailored for a traditional Igbo wedding ceremony.",
     tone: "forest",
+    photo: photos.portfolioTraditionalAgbada,
   },
   {
     id: 2,
@@ -151,6 +155,7 @@ export const portfolioItems: {
     client: "Corporate executive, Enugu",
     desc: "A sharply structured two-piece suit with a soft shoulder and tapered trouser for an executive client.",
     tone: "charcoal",
+    photo: photos.portfolioCorporateSuit,
   },
   {
     id: 3,
@@ -160,6 +165,7 @@ export const portfolioItems: {
     client: "Bride, white wedding",
     desc: "A fitted bridal gown with a hand-beaded bodice and cathedral train, built over three fittings.",
     tone: "gold",
+    photo: photos.portfolioBridalGown,
   },
   {
     id: 4,
@@ -169,6 +175,7 @@ export const portfolioItems: {
     client: "Personal styling client",
     desc: "A relaxed co-ord set in bold Ankara print, designed for effortless weekend elegance.",
     tone: "burgundy",
+    photo: photos.portfolioAnkaraCasual,
   },
   {
     id: 5,
@@ -178,6 +185,7 @@ export const portfolioItems: {
     client: "Before & after resizing",
     desc: "A dated senator outfit re-cut and resized into a modern, closer-fitting silhouette.",
     tone: "charcoal",
+    photo: photos.portfolioSenatorAlterations,
   },
   {
     id: 6,
@@ -187,6 +195,7 @@ export const portfolioItems: {
     client: "Wedding guest, Aso-Ebi",
     desc: "A form-fitting Aso-Ebi gown in deep burgundy George fabric with hand-set coral bead trim.",
     tone: "burgundy",
+    photo: photos.portfolioBurgundyAsoEbi,
   },
   {
     id: 7,
@@ -196,6 +205,7 @@ export const portfolioItems: {
     client: "Business consultant",
     desc: "A tailored blouse and trouser set in ivory silk crepe, made for a client-facing corporate role.",
     tone: "ivory",
+    photo: photos.portfolioCorporateBlouse,
   },
   {
     id: 8,
@@ -205,6 +215,7 @@ export const portfolioItems: {
     client: "Bridesmaid party, 6 gowns",
     desc: "Resizing and hemming for a full bridal party to guarantee a uniform, flattering fit for every gown.",
     tone: "gold",
+    photo: photos.portfolioBridalParty,
   },
 ];
 
@@ -278,6 +289,7 @@ export const testimonials = [
     rating: 5,
     text: "B'chile made my traditional wedding attire and I still get compliments months later. The embroidery, the fit, everything was beyond what I imagined. They listened to every detail I wanted.",
     tag: "Traditional Wedding Attire",
+    photo: photos.testimonialWoman1,
   },
   {
     name: "Obinna Okafor",
@@ -285,6 +297,7 @@ export const testimonials = [
     rating: 5,
     text: "I needed three suits altered before a work trip and they turned it around in four days with a perfect finish. You genuinely cannot tell they were altered — that's the mark of real skill.",
     tag: "Corporate Alterations",
+    photo: photos.testimonialMan1,
   },
   {
     name: "Ngozi Adiele",
@@ -292,6 +305,7 @@ export const testimonials = [
     rating: 5,
     text: "The consultation alone was worth it. They helped me figure out silhouettes that actually suit my body instead of just what's trending, then built my Aso-Ebi around that. Flawless fit.",
     tag: "Style Consultation + Aso-Ebi",
+    photo: photos.testimonialWoman2,
   },
   {
     name: "Kelechi Nwafor",
@@ -299,6 +313,7 @@ export const testimonials = [
     rating: 5,
     text: "My agbada for my brother's wedding was a masterpiece. Precise, richly detailed, and delivered exactly when promised. B'chile is the definition of premium tailoring in Enugu.",
     tag: "Custom Agbada",
+    photo: photos.testimonialMan2,
   },
   {
     name: "Amarachi Umeh",
@@ -306,6 +321,7 @@ export const testimonials = [
     rating: 5,
     text: "My wedding gown was restructured from a dress I already owned into something that felt entirely new and made for me. The team's attention to detail on the beadwork was incredible.",
     tag: "Bridal Restyle",
+    photo: photos.testimonialWoman3,
   },
   {
     name: "Ifeanyi Chukwu",
@@ -313,6 +329,7 @@ export const testimonials = [
     rating: 5,
     text: "Booked a same-day consultation via WhatsApp and had my measurements taken within the hour. Professional from the first message to final delivery. Highly recommend for busy clients.",
     tag: "Custom Design",
+    photo: photos.testimonialMan3,
   },
 ];
 
@@ -348,6 +365,7 @@ export const blogPosts = [
     date: "2026-06-02",
     category: "Style Guide",
     tone: "gold" as const,
+    photo: photos.blogFabricFlatlay,
   },
   {
     slug: "signs-your-suit-needs-alteration",
@@ -357,6 +375,7 @@ export const blogPosts = [
     date: "2026-05-18",
     category: "Alterations",
     tone: "charcoal" as const,
+    photo: photos.blogAlterations,
   },
   {
     slug: "planning-your-bridal-fitting-timeline",
@@ -366,5 +385,6 @@ export const blogPosts = [
     date: "2026-04-27",
     category: "Bridal",
     tone: "burgundy" as const,
+    photo: photos.blogBridalTimeline,
   },
 ];

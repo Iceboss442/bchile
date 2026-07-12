@@ -3,11 +3,12 @@ import { ArrowRight, CheckCircle2, MessageCircle } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Photo from "@/components/Photo";
 import ServiceIcon from "@/components/ServiceIcon";
 import Button from "@/components/Button";
 import { services, packages } from "@/lib/data";
 import { waLink } from "@/lib/site";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Services — Custom Design, Alterations & Consultations",
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 const tones = ["charcoal", "burgundy", "forest"] as const;
+const serviceImages = [photos.serviceCustomDesign, photos.serviceAlterations, photos.serviceConsultation];
 
 export default function ServicesPage() {
   return (
@@ -28,6 +30,7 @@ export default function ServicesPage() {
         crumb="Services"
         imgLabel="Tailor at work, pinning fabric on a mannequin"
         imgDesc="Services hero photograph, 1920×1000"
+        image={photos.serviceCustomDesign}
       />
 
       {services.map((s, i) => (
@@ -35,10 +38,12 @@ export default function ServicesPage() {
           <div className="container-custom grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
             <Reveal className={i % 2 === 1 ? "lg:order-2" : ""}>
               <div className="aspect-[4/3]">
-                <PlaceholderImage
+                <Photo
                   tone={tones[i % tones.length]}
                   label={`${s.title} — signature project photograph`}
                   desc="1200×900"
+                  src={serviceImages[i]}
+                  alt={`${s.title} in progress at B'chile Fashion World`}
                 />
               </div>
             </Reveal>

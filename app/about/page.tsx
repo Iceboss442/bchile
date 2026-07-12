@@ -3,10 +3,11 @@ import { ArrowRight, MapPin } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Photo from "@/components/Photo";
 import Button from "@/components/Button";
 import { values } from "@/lib/data";
 import { siteConfig } from "@/lib/site";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -25,6 +26,7 @@ export default function AboutPage() {
         crumb="About"
         imgLabel="Wide shot of the B'chile tailoring workshop, natural light"
         imgDesc="About hero photograph, 1920×1000"
+        image={photos.founderCutting}
       />
 
       {/* BRAND STORY */}
@@ -61,10 +63,22 @@ export default function AboutPage() {
           <Reveal delay={0.1}>
             <div className="grid grid-cols-2 gap-4">
               <div className="aspect-[3/4]">
-                <PlaceholderImage tone="charcoal" label="Founder at the cutting table" desc="820×1080" />
+                <Photo
+                  tone="charcoal"
+                  label="Founder at the cutting table"
+                  desc="820×1080"
+                  src={photos.tailorCuttingFabric}
+                  alt="Tailor carefully cutting fabric at the cutting table"
+                />
               </div>
               <div className="mt-8 aspect-[3/4]">
-                <PlaceholderImage tone="gold" label="Hand-stitching detail" desc="820×1080" />
+                <Photo
+                  tone="gold"
+                  label="Hand-stitching detail"
+                  desc="820×1080"
+                  src={photos.handStitching}
+                  alt="Close-up of hand-stitching detail on a garment"
+                />
               </div>
             </div>
           </Reveal>
@@ -76,7 +90,13 @@ export default function AboutPage() {
         <div className="container-custom grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           <Reveal className="order-2 lg:order-1">
             <div className="aspect-[4/5]">
-              <PlaceholderImage tone="forest" label="Portrait of the B'chile founder in the studio" desc="960×1200" />
+              <Photo
+                tone="forest"
+                label="Portrait of the B'chile founder in the studio"
+                desc="960×1200"
+                src={photos.founderPortrait}
+                alt="Portrait of the B'chile founder in the studio"
+              />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="order-1 lg:order-2">
@@ -133,16 +153,40 @@ export default function AboutPage() {
           <Reveal>
             <div className="grid grid-cols-2 gap-4">
               <div className="aspect-square">
-                <PlaceholderImage tone="burgundy" label="Fabric selection wall" desc="700×700" />
+                <Photo
+                  tone="burgundy"
+                  label="Fabric selection wall"
+                  desc="700×700"
+                  src={photos.fabricWall}
+                  alt="Wall of colourful fabric selections"
+                />
               </div>
               <div className="aspect-square">
-                <PlaceholderImage tone="ivory" label="Finished garments on rail" desc="700×700" />
+                <Photo
+                  tone="ivory"
+                  label="Finished garments on rail"
+                  desc="700×700"
+                  src={photos.garmentsOnRail}
+                  alt="Finished garments hanging on a rail"
+                />
               </div>
               <div className="aspect-square">
-                <PlaceholderImage tone="gold" label="Sewing machine detail" desc="700×700" />
+                <Photo
+                  tone="gold"
+                  label="Sewing machine detail"
+                  desc="700×700"
+                  src={photos.sewingMachineDetail}
+                  alt="Close-up detail of a sewing machine"
+                />
               </div>
               <div className="aspect-square">
-                <PlaceholderImage tone="charcoal" label="Client fitting session" desc="700×700" />
+                <Photo
+                  tone="charcoal"
+                  label="Client fitting session"
+                  desc="700×700"
+                  src={photos.clientFitting}
+                  alt="Tailor fitting a client with a tape measure"
+                />
               </div>
             </div>
           </Reveal>

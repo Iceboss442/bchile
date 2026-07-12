@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import Button from "@/components/Button";
 import PortfolioGrid from "@/components/PortfolioGrid";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Portfolio & Gallery",
@@ -22,6 +23,7 @@ export default function PortfolioPage() {
         crumb="Portfolio"
         imgLabel="Grid of styled garments on mannequins, studio lighting"
         imgDesc="Portfolio hero photograph, 1920×1000"
+        image={photos.mannequinsDisplay}
       />
 
       <section className="py-20 sm:py-28">

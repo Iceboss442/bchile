@@ -3,11 +3,12 @@ import { ArrowRight, CheckCircle2, Instagram, MessageCircle } from "lucide-react
 import Button from "@/components/Button";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Photo from "@/components/Photo";
 import ServiceIcon from "@/components/ServiceIcon";
 import TestimonialCarousel from "@/components/TestimonialCarousel";
 import { services, processSteps, portfolioItems } from "@/lib/data";
 import { siteConfig, waLink } from "@/lib/site";
+import { photos } from "@/lib/photos";
 
 export default function Home() {
   const featuredPortfolio = portfolioItems.slice(0, 8);
@@ -16,12 +17,15 @@ export default function Home() {
     <>
       {/* HERO */}
       <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-charcoal">
-        <PlaceholderImage
+        <Photo
           fill
+          priority
           tone="charcoal"
           label="Elegant Nigerian model in a tailored gold-trimmed agbada, studio portrait"
           desc="Hero photograph — full-bleed, 1920×1200"
-          className="opacity-70"
+          src={photos.heroAgbada}
+          alt="Elegant Nigerian man in a tailored traditional agbada"
+          className="opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/70 to-charcoal/30" />
         <div className="container-custom relative z-10 pt-24">
@@ -76,10 +80,12 @@ export default function Home() {
         <div className="container-custom grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
           <Reveal>
             <div className="relative aspect-[4/5] w-full">
-              <PlaceholderImage
+              <Photo
                 tone="gold"
                 label="B'chile founder fitting a client in the studio"
                 desc="Workshop portrait, 1000×1250"
+                src={photos.clientFitting}
+                alt="Tailor fitting a client in the studio"
                 className="rounded-sm"
               />
               <div className="absolute -bottom-6 -left-6 hidden w-48 rounded-sm border border-gold/30 bg-charcoal p-5 shadow-xl sm:block">
@@ -175,7 +181,14 @@ export default function Home() {
                   className="group relative block aspect-square overflow-hidden rounded-sm"
                 >
                   <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
-                    <PlaceholderImage tone={item.tone} label={item.title} desc={item.fabric} showIcon={false} />
+                    <Photo
+                      tone={item.tone}
+                      label={item.title}
+                      desc={item.fabric}
+                      src={item.photo}
+                      alt={item.title}
+                      sizes="(max-width: 640px) 50vw, 25vw"
+                    />
                   </div>
                   <div className="absolute inset-0 flex items-end bg-gradient-to-t from-charcoal/85 via-charcoal/0 to-charcoal/0 p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                     <div>
@@ -234,13 +247,14 @@ export default function Home() {
 
       {/* CTA BANNER */}
       <section className="relative overflow-hidden bg-burgundy py-20">
-        <PlaceholderImage
+        <Photo
           fill
           tone="burgundy"
           label="Detail shot of hand embroidery on rich fabric"
           desc="CTA background texture"
-          className="opacity-30"
-          showIcon={false}
+          src={photos.embroideryDetail}
+          alt="Detail shot of gold embroidery on rich fabric"
+          className="opacity-40"
         />
         <div className="container-custom relative z-10 flex flex-col items-center gap-8 text-center">
           <Reveal>
@@ -287,7 +301,7 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="group relative aspect-square overflow-hidden"
               >
-                <PlaceholderImage tone={item.tone} label="" showIcon={false} />
+                <Photo tone={item.tone} label="" src={item.photo} alt={item.title} sizes="16vw" />
                 <div className="absolute inset-0 flex items-center justify-center bg-charcoal/0 transition-colors group-hover:bg-charcoal/50">
                   <Instagram className="h-5 w-5 text-ivory opacity-0 transition-opacity group-hover:opacity-100" />
                 </div>

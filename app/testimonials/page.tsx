@@ -3,9 +3,10 @@ import { ArrowRight } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import StarRating from "@/components/StarRating";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Photo from "@/components/Photo";
 import Button from "@/components/Button";
 import { testimonials } from "@/lib/data";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Testimonials",
@@ -26,6 +27,7 @@ export default function TestimonialsPage() {
         crumb="Testimonials"
         imgLabel="Happy client in finished custom garment, candid smile"
         imgDesc="Testimonials hero photograph, 1920×1000"
+        image={photos.portfolioBridalGown}
       />
 
       <section className="py-24 sm:py-32">
@@ -36,7 +38,7 @@ export default function TestimonialsPage() {
                 <div className="card-elevated flex h-full flex-col rounded-sm p-7">
                   <div className="flex items-center gap-3">
                     <div className="h-12 w-12 shrink-0 overflow-hidden rounded-full">
-                      <PlaceholderImage tone={tones[i % tones.length]} label="" showIcon={false} />
+                      <Photo tone={tones[i % tones.length]} label="" src={t.photo} alt={t.name} sizes="48px" />
                     </div>
                     <div>
                       <p className="text-sm font-semibold text-charcoal">{t.name}</p>

@@ -6,6 +6,7 @@ import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import Button from "@/components/Button";
 import { pricing, packages, faqs } from "@/lib/data";
+import { photos } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "Pricing",
@@ -24,6 +25,7 @@ export default function PricingPage() {
         crumb="Pricing"
         imgLabel="Close-up of price tag and fine fabric swatches"
         imgDesc="Pricing hero photograph, 1920×1000"
+        image={photos.goldFabricSwatch}
       />
 
       <section className="py-24 sm:py-32">
